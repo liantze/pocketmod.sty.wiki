@@ -1,0 +1,1 @@
+[Click to open in Overleaf!](https://www.overleaf.com/docs?snip_uri=https://github.com/liantze/pocketmod.sty/archive/refs/heads/master.zip&main_document=sample.tex)
